@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="55%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g3)"/>
+  <circle cx="960" cy="210" r="230" fill="#a855f7" opacity="0.16"/>
+  <circle cx="320" cy="560" r="210" fill="#f97316" opacity="0.14"/>
+  <g transform="translate(80, 260)">
+    <rect width="84" height="84" rx="22" fill="#c084fc" opacity="0.22"/>
+    <path d="M32 24 L62 42 L32 60 Z" fill="#d8b4fe"/>
+    <text x="0" y="140" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="700">Sintel</text>
+    <text x="0" y="192" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="28">Fantasy Short Film · Atmospheric Storytelling</text>
+  </g>
+</svg>
